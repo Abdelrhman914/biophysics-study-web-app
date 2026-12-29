@@ -55,7 +55,7 @@ export function Sidebar({ view, navigate, open, collapsed, close, onHelp }: Side
   return (
     <aside className={`sidebar${open ? " open" : ""}${collapsed ? " collapsed" : ""}`} aria-label="Main menu">
       <div className="side-head flex items-center gap-3 px-[18px] pb-5 pt-6">
-        <img src={`${import.meta.env.BASE_URL}biophysics-mark.svg`} alt="" aria-hidden="true" className="h-9 w-9 flex-none" />
+        <img src={`${import.meta.env.BASE_URL}biophysics-logo-v2.svg`} alt="" aria-hidden="true" className="h-9 w-9 flex-none" />
         <div className="side-label leading-tight">
           <div className="font-serif text-[17px] tracking-[-0.4px]" style={{ color: "var(--sidebar-text)" }}>BIOPHYSICS</div>
           <div className="mt-0.5 text-[8.5px] font-semibold uppercase tracking-[1.6px]" style={{ color: "var(--sidebar-dim)" }}>Study notes</div>
