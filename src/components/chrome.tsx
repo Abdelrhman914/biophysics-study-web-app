@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import {
-  Activity, ALargeSmall, Bold, BookOpen, CircleHelp, ClipboardList, Layers, LayoutDashboard, Menu,
+  ALargeSmall, Bold, BookOpen, CircleHelp, ClipboardList, Layers, LayoutDashboard, Menu,
   Microscope, Minus, NotebookText, Palette, PanelLeftClose, PanelLeftOpen, Plus,
   Sigma, Star, TrendingUp, X, ChevronDown,
 } from "lucide-react";
@@ -55,9 +55,7 @@ export function Sidebar({ view, navigate, open, collapsed, close, onHelp }: Side
   return (
     <aside className={`sidebar${open ? " open" : ""}${collapsed ? " collapsed" : ""}`} aria-label="Main menu">
       <div className="side-head flex items-center gap-3 px-[18px] pb-5 pt-6">
-        <div className="flex h-9 w-9 flex-none items-center justify-center rounded-[5px]" style={{ background: "var(--sel-bg)", color: "var(--sel-text)" }}>
-          <Activity size={19} strokeWidth={1.65} />
-        </div>
+        <img src={`${import.meta.env.BASE_URL}biophysics-mark.svg`} alt="" aria-hidden="true" className="h-9 w-9 flex-none" />
         <div className="side-label leading-tight">
           <div className="font-serif text-[17px] tracking-[-0.4px]" style={{ color: "var(--sidebar-text)" }}>BIOPHYSICS</div>
           <div className="mt-0.5 text-[8.5px] font-semibold uppercase tracking-[1.6px]" style={{ color: "var(--sidebar-dim)" }}>Study notes</div>
